@@ -1,6 +1,7 @@
 ---
 title: "使用 dnsmasq 架設建議測試 DNS"
 date: 2026-03-11 10:05:00 +0800
+lastmod: 2026-08-24T09:52:00+08:00
 categories: 
   - Linux
 tags:
@@ -24,7 +25,7 @@ tags:
 sudo apt install dnsmasq
 ```
 
-加入設定檔 /etc/dnsmasq/dev-host.conf，內容如下
+加入設定檔 /etc/dnsmasq.d/dev-host.conf，內容如下
 
 ```conf
 # 監聽本機的 127.0.0.1 和 192.168.0.100。

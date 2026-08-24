@@ -1,6 +1,7 @@
 ---
 title: "安裝 Linux Mint 磁碟分割範例"
 date: 2025-12-13 09:15:00 +0800
+lastmod: 2026-08-24T09:38:00+0800
 categories: 
   - Linux
 tags:
@@ -24,9 +25,15 @@ tags:
 /boot/efi 可用 GParted 設定 flag，可複選 `esp` 和 `boot`。
 {{< /alert >}}
 
-### /boot 分割區
+分割第一個磁區從 1 MB 開始， 1 MB 因為保留給磁碟分割表和 Bootloader。
 
+{{< alert type="notice" >}}
 有些教學會要切 /boot 目錄，但是其實可以只切 / ， /boot 會自動掛載在 / 底下，可省去更新時可能發生 /boot 目錄空間不足的問題。
+{{< /alert >}}
+
+### 安裝 Linux Mint 小提醒
+
+安裝 Linux Mint 過程中會問 grub 要安裝在那，請選擇 /sda。
 
 ### swap 分割區
 
